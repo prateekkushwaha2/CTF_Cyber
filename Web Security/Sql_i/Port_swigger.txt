@@ -1,0 +1,19 @@
+Link for sql-injection Port Swigger
+https://portswigger.net/web-security/sql-injection#what-is-sql-injection-sqli
+
+1.What is Sql injection and also it can be used to perform the denial of service attack
+
+2. what is the impact of a successful sql injection attack?
+
+3. How to detect sql injection vulnerabilities.
+-> Single quote character(') , OR 1=1 , OR 1=2 , lokking for time difference , payloads designed to trigger time delays , QAST payloads
+
+4. SQl injection in different parts of the query
+
+5. sql injection examples:
+     1. Retrieving hidden data - https://insecure-website.com/products?category=Gifts'--
+     ->In the lab using burpsuite intercept the request and then use /products?category=Gifts'+OR+1=1'--
+  
+6. Subverting application logic:
+    1. Bypassing forms examples - administrator' --
+    -> In the burpsuite 

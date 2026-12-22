@@ -1,0 +1,37 @@
+
+Numbered  extended :
+
+R4(config)#access-list 111 deny icmp host 10.10.10.10 host 20.20.20.10 echo
+R4(config)#access-list 111 permit ip any any
+R4(config)#int g0/0
+R4(config-if)#ip access-group 111 in
+
+
+===============
+Numbered Standard:
+
+R1(config)#access-list 10 deny 10.10.10.10
+R1(config)#access-list 10 permit any
+R1(config)#int g0/1
+R1(config-if)#ip access-group 10 out
+=============
+
+Named Standard:
+
+
+R4(config)#access-list 111 deny icmp host 10.10.10.10 host 20.20.20.10 echo
+R4(config)#access-list 111 permit ip any any
+R4(config)#int g0/0
+R4(config-if)#ip access-group 111 in
+
+================
+
+
+>At the end of every acl there is a implicit deny statement that denied all the traffic other than the acl configured.
+>This implicit deny statement is not visible
+
+
+
+
+
+

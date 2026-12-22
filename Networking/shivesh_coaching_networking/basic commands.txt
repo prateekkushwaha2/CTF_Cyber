@@ -1,0 +1,27 @@
+enable
+conf terminal
+int g0/1
+ip add 192.168.10.1 255.255.255.0
+no sh	
+
+global mode commands:
+enable password 1234
+enable secret 1234
+hostname R1
+
+no enable password 1234
+no enable secret 1234
+
+int mode:
+int g0/1
+ip add 192.168.10.1 255.255.255.0
+no sh	
+
+no ip add 192.168.10.1 255.255.255.0(to remove an ip)
+
+priviledge mode:
+sh ip interface brief
+sh runn
+sh start
+
+=========================================

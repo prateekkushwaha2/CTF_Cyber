@@ -1,0 +1,164 @@
+CCNA – 150 Interview Questions (Full Set)
+
+
+
+NETWORK FUNDAMENTALS (1–15)
+What is a network?
+Difference between LAN, MAN, WAN?
+What is a node?
+What is topology? Types?
+What is bandwidth vs throughput?
+What is latency?
+What is collision domain?
+What is broadcast domain?
+What is a router?
+What is a switch?
+What is MAC address?
+What is IP address?
+Logical vs physical address?
+Why do we need networking?
+What happens when a device sends data in a network?
+🟢 OSI & TCP/IP (16–30)
+Explain OSI model layers.
+What is PDU in each layer?
+What is encapsulation?
+Difference between segmentation and fragmentation?
+What is Transport layer role?
+TCP vs UDP?
+What are port numbers?
+Well-known port range?
+What happens in session layer?
+What is presentation layer?
+What is network layer responsibility?
+What is data-link layer function?
+Difference OSI vs TCP/IP?
+Full duplex vs half duplex?
+Which layer handles encryption?
+🟢 IP ADDRESSING & SUBNETTING (31–55)
+What is IPv4?
+What is IPv6?
+IPv4 vs IPv6?
+What is subnetting?
+What is subnet mask?
+What is network ID?
+What is broadcast IP?
+Private IP ranges?
+Public vs private IP?
+What is CIDR?
+What is VLSM?
+How many hosts in /24?
+How many hosts in /30?
+What is wildcard mask?
+Convert 255.255.255.0 to wildcard.
+What is default gateway?
+What is loopback address?
+What is link-local IPv6?
+IPv6 shortening rules?
+What is APIPA?
+What happens if subnet mask is wrong?
+How to calculate subnet quickly?
+What is classful addressing?
+What is classless addressing?
+Difference between network bits and host bits?
+🟢 ICMP & ARP (56–65)
+What is ICMP?
+ICMP protocol number?
+What is ping?
+What is TTL?
+ICMP types (0, 8, 3)?
+What is traceroute?
+What is ARP?
+How ARP works?
+What is ARP request and reply?
+What happens if ARP fails?
+🟢 TCP/UDP (66–75)
+What is TCP?
+What is UDP?
+TCP features?
+UDP features?
+Why TCP is reliable?
+What is 3-way handshake?
+What is retransmission?
+Which apps use TCP?
+Which apps use UDP?
+When to use UDP over TCP?
+🟢 VLAN, TRUNK, VTP (76–95)
+What is VLAN?
+Why VLAN is used?
+What is access port?
+What is trunk port?
+What is VLAN tagging?
+What is native VLAN?
+What is DTP?
+DTP modes?
+What is VTP?
+VTP modes?
+Difference access vs trunk?
+What happens if VLAN mismatch?
+How to assign VLAN to port? (practical)
+How to configure trunk?
+What is VLAN hopping?
+Scenario: PC cannot communicate across VLANs — why?
+Scenario: trunk not forming — reasons?
+Scenario: VLAN not passing traffic — debug steps?
+How to verify VLAN config?
+What is inter-VLAN routing?
+🟢 INTER-VLAN + FHRP (96–105)
+What is router-on-a-stick?
+What is SVI?
+Difference SVI vs router-on-stick?
+What is HSRP?
+HSRP election process?
+What is VRRP?
+Difference HSRP vs VRRP?
+What is GLBP?
+Scenario: gateway not reachable — possible issues?
+Scenario: HSRP not switching — why?
+🟢 STP & ETHERCHANNEL (106–120)
+What is STP?
+Why STP is needed?
+What is root bridge?
+Root bridge election?
+What is root port?
+What is designated port?
+STP port states?
+What is BPDU?
+What is portfast?
+What is BPDU guard?
+What is EtherChannel?
+LACP vs PAgP?
+Scenario: loop in network — how to fix?
+Scenario: STP blocking wrong port — why?
+Scenario: EtherChannel not forming — reasons?
+🟢 ROUTING (STATIC + DYNAMIC) (121–135)
+What is routing?
+What is static routing?
+What is default route?
+What is dynamic routing?
+What is RIP?
+RIP limitations?
+What is EIGRP?
+EIGRP metric?
+What is OSPF?
+OSPF metric?
+What is router ID?
+What is DR/BDR?
+Scenario: OSPF neighbors not forming — why?
+Scenario: route missing in table — debug?
+Difference RIP vs OSPF vs EIGRP?
+🟢 ACL, NAT, DHCP (136–150)
+What is ACL?
+Types of ACL?
+Standard vs extended ACL?
+What is implicit deny?
+Where to place ACL?
+What is NAT?
+Static NAT vs Dynamic NAT vs PAT?
+What is DHCP?
+What is DORA process?
+What is DHCP relay?
+What is DHCP snooping?
+Scenario: user cannot access internet — NAT issue?
+Scenario: ACL blocking traffic — how to debug?
+Scenario: DHCP not assigning IP — reasons?
+Scenario: only some users can access server — how to design ACL?
